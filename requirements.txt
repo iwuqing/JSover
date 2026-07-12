@@ -1,0 +1,8 @@
+numpy
+scipy
+SimpleITK
+PyYAML
+torch
+tqdm
+
+# Install the tiny-cuda-nn Python bindings separately for the local CUDA toolkit.
